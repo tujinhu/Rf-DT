@@ -1,0 +1,72 @@
+{
+    "FAULT_CASE": [
+        {
+            "CaseID": 8,
+            "Subsystem": "Power",
+            "Component": "Motor",
+            "FaultID": "123450",
+            "FaultType": "Motor Fault",
+            "FaultMode": "收集悬停数据",
+            "FaultParams": "0",
+            "ControlSequence": "2,1;1,1,1;2,3,0,0,-1;1,1,10;2,10,2,3;2,8;1,1,6;2,9,12,3,1,-1,-1,0,6;1,1,6;2,10,2,8;2,7;1,1,5;2,10,2,7",
+            "TestStatus": "Finished"
+        },
+        {
+            "CaseID": 9,
+            "Subsystem": "Power",
+            "Component": "Motor",
+            "FaultID": "123450",
+            "FaultType": "Motor Fault",
+            "FaultMode": "收集悬停数据",
+            "FaultParams": "0",
+            "ControlSequence": "2,1;1,1,1;2,3,0,0,-1;1,1,10;2,10,2,3;2,8;1,1,20;2,10,2,8;2,7;1,1,5;2,10,2,7",
+            "TestStatus": "Finished"
+        },
+        {
+            "CaseID": 10,
+            "Subsystem": "Power",
+            "Component": "Motor",
+            "FaultID": "123450",
+            "FaultType": "Motor Fault",
+            "FaultMode": "悬停下切换IMU源",
+            "FaultParams": "0",
+            "ControlSequence": "2,1;1,1,1;2,3,0,0,-1;1,1,10;2,10,2,3;2,6;1,1,4;2,10,2,6;2,7;1,1,5;2,10,2,7",
+            "TestStatus": "Finished"
+        },
+        {
+            "CaseID": 11,
+            "Subsystem": "Power",
+            "Component": "Motor",
+            "FaultID": "123450",
+            "FaultType": "Motor Fault",
+            "FaultMode": "注入加速度计故障后切换虚拟IMU源",
+            "FaultParams": "0",
+            "ControlSequence": "2,1;1,1,1;2,3,0,0,-1;1,1,10;2,10,2,3;2,8;1,1,3;2,9,12,3,1,-1,-1,0,5;1,1,20;2,10,2,8;2,7;1,1,5;2,10,2,7",
+            "TestStatus": "Finished" 
+        },
+        {
+            "CaseID": 12,
+            "Subsystem": "Power",
+            "Component": "Motor",
+            "FaultID": "123450",
+            "FaultType": "Motor Fault",
+            "FaultMode": "安全评估决策案例",
+            "FaultParams": "0",
+            "ControlSequence": "2,1;1,1,1;2,3,0,0,-1;1,1,10;2,10,2,3;2,8;1,1,3;2,9,12,3,1,-1,-1,0,15;1,1,20;2,10,2,8;2,7;1,1,5;2,10,2,7",
+            "TestStatus": "Finished"
+        },
+        {
+            "CaseID": 13,
+            "Subsystem": "Power",
+            "Component": "Motor",
+            "FaultID": "123450",
+            "FaultType": "Motor Fault",
+            "FaultMode": "故障效果测试",
+            "FaultParams": "0",
+            "ControlSequence": "2,1;1,1,1;2,3,0,0,-1;1,1,10;2,10,2,3;2,9,12,2,1,-1,-1,1.5,9;1,1,20;2,10,2,9;2,7;1,1,5;2,10,2,7",
+            "TestStatus": "Finished"
+        }
+    ],
+    "TEST_CASE": "11;11",
+    "VISION": "Off"
+}

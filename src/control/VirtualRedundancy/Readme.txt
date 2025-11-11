@@ -1,0 +1,4 @@
+Note：
+Before running this file, please download the RflySim toolchain. Then move the project to the downloaded PX4PSP\WinWSL\rootfs\root folder. Manually open the bat file under VirtualRedundancy\config, wait for the toolchain to initialize successfully, and then run the script in the WSL environment.
+
+Please note that this script contains specific fault injection and virtual redundancy switching interfaces. Users must manually modify the PX4 source code to add these interfaces; otherwise, faults will not be triggered and virtual redundancy replacement will not be achieved. If you need this script, please contact the project maintainer for further information.
